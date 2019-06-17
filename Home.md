@@ -2,7 +2,6 @@ The following is a list of free, open source books on machine learning, statisti
 ## List is Aweosome
 ## Machine-Learning / Data Mining
 
-* [The Hundred-Page Machine Learning Book](http://themlbook.com/wiki/doku.php)
 * [Real World Machine Learning](https://www.manning.com/books/real-world-machine-learning) [Free Chapters]
 * [An Introduction To Statistical Learning](https://www-bcf.usc.edu/~gareth/ISL/) - Book + R Code
 * [Elements of Statistical Learning](https://web.stanford.edu/~hastie/ElemStatLearn/) - Book
